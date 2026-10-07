@@ -3,8 +3,11 @@ rtl/sdp_ram.sv
 rtl/xorshift32.sv
 rtl/izh_core.sv
 rtl/izh_array.sv
+rtl/izh_net.sv
 rtl/SNN.sv
 tb/izh_ref_pkg.sv
 tb/tb_izh_core.sv
 tb/tb_izh_array.sv
+tb/tb_izh_net.sv
+tb/tb_rstdp.sv
 tb/tb_snn.sv

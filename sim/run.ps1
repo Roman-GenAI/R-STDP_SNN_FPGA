@@ -13,7 +13,7 @@ try {
   if (-not (Test-Path work)) { vlib work | Out-Null }
   vlog -sv -quiet -svinputport=var -work work @rtl
   if ($LASTEXITCODE -ne 0) { throw "vlog failed" }
-  $gen = $G.Split(",", [StringSplitOptions]::RemoveEmptyEntries) | ForEach-Object { "-g$($_.Trim())" }
+  $gen = @($G.Split(",", [StringSplitOptions]::RemoveEmptyEntries) | ForEach-Object { "-g$($_.Trim())" })
   if ($Gui) {
     vsim -voptargs=+acc @gen work.$Tb -do "add wave -r /$Tb/*; run -all"
   } else {
