@@ -24,5 +24,8 @@ sim/*.wlf
 sim/*.csv
 sim/*.png
 sim/*.vstf
+sim/*.txt
+py/*.json
+py/*.png
 modelsim.ini
 __pycache__/

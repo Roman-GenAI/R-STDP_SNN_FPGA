@@ -1,0 +1,46 @@
+package cp_cfg_pkg;
+
+  localparam int K = 16;
+  localparam int NP = 16;
+  localparam int LANES = 16;
+  localparam int N = 96;
+  localparam int NIN = 64;
+  localparam int DT_SHIFT = 1;
+  localparam int WIN = 40;
+  localparam int MAX_STEPS = 500;
+  localparam int A_PLUS = 16384;
+  localparam int A_MINUS = 16384;
+  localparam int TAU_PLUS = 20;
+  localparam int TAU_MINUS = 20;
+  localparam int TAU_C = 80;
+  localparam int TAU_DA = 10;
+  localparam int ETA_SHIFT = 9;
+  localparam int UPD_LOG2 = 1;
+  localparam int W_MAX = 786432;
+  localparam int W0 = 393216;
+  localparam int W_LAT = -131072;
+  localparam int I_IN = 2621440;
+  localparam int EG_0 = 204800;
+  localparam int EG_1 = 245760;
+  localparam int EG_2 = 2340571;
+  localparam int EG_3 = 245760;
+  localparam int G_IN = 887;
+  localparam int G_OUT = 1330;
+  localparam int BIAS_IN = 0;
+  localparam int BIAS_OUT = 0;
+  localparam int P_IN_0 = 6554;
+  localparam int P_IN_1 = 13107;
+  localparam int P_IN_2 = -4259840;
+  localparam int P_IN_3 = 131072;
+  localparam int P_OUT_0 = 1311;
+  localparam int P_OUT_1 = 13107;
+  localparam int P_OUT_2 = -4259840;
+  localparam int P_OUT_3 = 524288;
+  localparam int B_TH = 209715;
+  localparam int B_X = 31457;
+  localparam int B_V = 0;
+  localparam int K_R = 33554432;
+  localparam int R_FAIL = -65536;
+  localparam int SEED = 1;
+
+endpackage

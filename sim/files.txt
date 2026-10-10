@@ -4,6 +4,10 @@ rtl/xorshift32.sv
 rtl/izh_core.sv
 rtl/izh_array.sv
 rtl/izh_net.sv
+rtl/cp_pkg.sv
+rtl/cp_cfg_pkg.sv
+rtl/cartpole.sv
+rtl/cp_agent.sv
 rtl/SNN.sv
 tb/izh_ref_pkg.sv
 tb/tb_izh_core.sv
@@ -11,3 +15,5 @@ tb/tb_izh_array.sv
 tb/tb_izh_net.sv
 tb/tb_rstdp.sv
 tb/tb_snn.sv
+tb/tb_cartpole.sv
+tb/tb_cp_agent.sv
