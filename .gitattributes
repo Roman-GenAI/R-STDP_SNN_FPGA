@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.qsf text eol=crlf
+*.qpf text eol=crlf
+*.png binary
